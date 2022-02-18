@@ -1,6 +1,6 @@
 ### Base keyword
 In both Box and Style objects the `base` property
-could be specified, which takes `a string`
+could be specified, which takes a `string`
 with the name of _**a Box**_ or a _**Style**_ to derive respectively.
 
 The derived object is basically the copy of the base object,
@@ -29,62 +29,64 @@ extended with properties, defined in derived object.
         "derived-style": {
             "base": "base-style",
             "dialogue.farewell": "Bye..."
-        },
-        // the derived style is the same as:
-        "style": {
-            "dialogue": {
-                "greeting": "Hi there!",
-                "farewell": "Bye..."
-            }
         }
     }
 }
 ```
-
+In this case, the `"derived-style"` is equal to the next one:
+```json
+{
+    "style": {
+        "dialogue": {
+            "greeting": "Hi there!",
+            "farewell": "Bye..."
+        }
+    }
+}
+```
+---
 ### Insert property of Box
 _**Alternatively**_ to the `command` property,
 an `insert` or `insert-command-blocks` property
 may be specified. It takes _**an array**_ of `commands insert blocks`.
 Each `commands insert block` contains a `commands` property,
 which is absolutely identical to the same [box](JSON-Box) property;
-and one of three position specifiers: `at`, `before` or `after`:
+and one of three position specifiers: 
+- `at` - takes either `"begin"` or `"end"` as a value, and inserts the commands at the beginning or at the end respectively.
+- `before` - takes the name of the executable to insert the commands before.
+- `after` - takes the name of the executable to insert the commands after.  
+Example:
 ```json
 {
     "insert": [
         {
-            // inserts the executables at the beginning.
-            // alternatively "end" value may be used 
-            // to insert at the end respectively
             "at": "begin",
             "commands": ["foo"]
         },
         {
-            // inserts the executables before the specified one,
-            // which must be added earlier
             "before": "foo",
             "commands": ["bar"]
         },
         {
-            // same as "before", but inserts after
-            // the specified executable
             "after": "bar",
             "commands": ["baz"]
         }
     ]
 }
-// The order would be:
-// - bar
-// - baz
-// - foo
 ```
-> **Note**. Inserts into _**nested**_ namespaces currently are _**not supported**_.
+The order would be:
+- bar
+- baz
+- foo
 
+> **Note**. Inserts into _**nested**_ namespaces currently are _**not supported**_.
+---
 ### Box inheritance example
+(`"derived-style"` from [Inheritance](JSON-Inheritance))
 ```json
 {
     "boxes": {
         "common": {
-            // from style inheritance example
             "style": "derived-style",
             "commands": [
                 "main",
