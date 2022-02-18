@@ -31,4 +31,4 @@ Any executable is either a Command or a Namespace.
 > **Note**. A single _**string**_ may be used _**instead**_ of an _**executable object**_.
 > It is _**interpreted as a Command**_ with _**just a name**_, set to the value
 > of _**this string**_.  
-> Examples of usage in [Inheritance](JsonInheritance)
+> Examples of usage in [Inheritance](JSON-Inheritance)
