@@ -1,13 +1,27 @@
+## Box object
+Consist of a mandatory `commands` property and an optional `style` property. Boxes support [Inheritance](JSON-Inheritance)!
+
+### Commands property
+Takes an array of [Executable](JSON-Executable).
+The order is maintained.
+```json
+{
+    "commands": [
+        { "name": "foo" },
+        { "name": "bar" }
+    ]
+}
+```
+
 ### Style property
-Sets the style for the box. Could be a string - name of a defined style
-in `styles`.
+Sets the style for the box. Could be a string - name of a defined style in `styles` object in the file root. Is set to `"default"` if omitted.
 ```json
 {
     "style": "derived-style"
 }
 ```
 Or it could be an "anonymous" style object, defined just in place.
-It's a regular [Style](JSON-Style) object, so you can use all its features.
+It's treated as a regular [Style](JSON-Style) object, so you can use all its features.
 ```json
 {
     "style": {
@@ -18,9 +32,6 @@ It's a regular [Style](JSON-Style) object, so you can use all its features.
     }
 }
 ```
-### Commands property
-Takes an array of [Executable](JSON-Executable).
-The order is maintained.
 
 ### Example
 "base-style" is from [Inheritance](JSON-Inheritance)
@@ -53,5 +64,3 @@ The order is maintained.
     ]
 }
 ```
-
-Boxes support [inheritance](JSON-Inheritance)!
