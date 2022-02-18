@@ -42,12 +42,11 @@ extended with properties, defined in derived object.
 ```
 
 ### Insert property of Box
-[box-docs]: <https://github.com/NebelFox/verbox/blob/dev/docs/json-deserialization/box.md>
 _**Alternatively**_ to the `command` property,
 an `insert` or `insert-command-blocks` property
 may be specified. It takes _**an array**_ of `commands insert blocks`.
 Each `commands insert block` contains a `commands` property,
-which is absolutely identical to the same [box][box-docs] property;
+which is absolutely identical to the same [box](JSON-Box) property;
 and one of three position specifiers: `at`, `before` or `after`:
 ```json
 {
