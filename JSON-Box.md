@@ -20,7 +20,7 @@ It's a regular [Style](JSON-Style) object, so you can use all its features.
 ```
 ### Commands property
 Takes an array of [Executable](JSON-Executable).
-The order remains the same.
+The order is maintained.
 
 ### Example
 ```json
