@@ -6,12 +6,11 @@ in `styles`.
     "style": "derived-style"
 }
 ```
-Or it could be an "anonymous" style object, defined just in place
+Or it could be an "anonymous" style object, defined just in place.
+It's a regular [Style](JSON-Style) object, so you can use all its features.
 ```json
 {
     "style": {
-        // As it's a style object, you can use
-        // all its features, described in style.md
         "base": "base-style",
         "dialogue": {
             "farewell": "Bye..."
