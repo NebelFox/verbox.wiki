@@ -50,5 +50,4 @@ style object, so we can reformat the example above as follows:
     "option.prefix": "--"
 }
 ```
-[inheritance-docs]: <https://github.com/NebelFox/verbox/blob/dev/docs/json-deserialization/inheritance.md>
-Styles support [inheritance][inheritance-docs]!
+Styles support [inheritance](JSON-Inheritance)!
