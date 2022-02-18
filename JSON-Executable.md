@@ -16,8 +16,10 @@
 The description could be multiline:
 ```json
 {
-    "description": ["first line of description",
-                    "second line of description"]
+    "description": [
+        "first description line",
+        "second description line"
+    ]
 }
 ```
 
