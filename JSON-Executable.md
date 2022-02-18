@@ -1,24 +1,24 @@
-### Common part:
+### Common properties
+
+- `name`: _mandatory_ **string**. Executable identifier, unique within the containing namespace.
+- `brief`: _optional_ **string**. Short info about the executable. Is displayed next to the name in the help message of the containing namespace.
+- `description`: _optional_ **string**(single-line) or **string[]**(multiline). Is displayed in the executable help message.
+
 ```json
 {
-    // Mandatory. 
-    "name": "executable-name",
-    
-    // Optional. Is displayed next to the command name
-    // in the help message of the namespace
-    // that contains this executable
-    "brief": "short one-line description",
-    
-    // Optional. Is displayed in the executable help message
-    "description": "single-line description"
-}
-```
-The description could be multiline:
-```json
-{
-    "description": [
-        "first description line",
-        "second description line"
+    "commands": [
+        {
+            "name": "foo",
+            "brief": "does nothing",
+            "description": "single-line description"
+        },
+        {
+            "name": "bar",
+            "description": [
+                "first line of a multiline description",
+                "second line of a multiline description"
+            ]
+        }
     ]
 }
 ```
@@ -28,7 +28,7 @@ Any executable is either a Command or a Namespace.
 ### Namespace:
 `commands` property - the same as in the box. Allows nesting.
 ### Command:
-`parameters` or `params` property - an array of [string parameter definitions](Parameters).  
+`parameters` or `params` property - an array of [string parameter definitions](Parameters).
 
 > **Note**. If _**neither**_ commands _**nor**_ parameters/params property
 > specified, the executable is _**interpreted as a Command**_.
