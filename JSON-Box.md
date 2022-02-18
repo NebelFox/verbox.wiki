@@ -21,7 +21,7 @@ Or it could be an "anonymous" style object, defined just in place
 ```
 ### Commands property
 [executable-docs]: <https://github.com/NebelFox/verbox/blob/dev/docs/json-deserialization/executable.md>
-Takes an array of `Executable`([executable.md][executable-docs]).
+Takes an array of [Executable](JSON-Executable).
 The order remains the same.
 
 ### Example
@@ -57,4 +57,4 @@ The order remains the same.
 ```
 
 [inheritance-docs]: <https://github.com/NebelFox/verbox/blob/dev/docs/json-deserialization/inheritance.md>
-Boxes support [inheritance][inheritance-docs]!
+Boxes support [inheritance](JSON-Inheritance)!
