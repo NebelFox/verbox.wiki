@@ -23,10 +23,10 @@ Takes an array of [Executable](JSON-Executable).
 The order is maintained.
 
 ### Example
+"base-style" is from [Inheritance](JSON-Inheritance)
 ```json
 {
     "style": {
-        // from inheritance.md
         "base": "base-style",
         "dialogue.greeting": "Greetings!"
     },
