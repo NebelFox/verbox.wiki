@@ -1,5 +1,6 @@
 ## Box object
-Consist of a mandatory `commands` property and an optional `style` property. Boxes support [Inheritance](JSON-Inheritance)!
+Consist of a mandatory `commands` property and an optional `style` property. Boxes support [Inheritance](JSON-Inheritance)!  
+(In examples "base-style" and "derived-style" are from [Inheritance](JSON-Inheritance))
 
 ### Commands property
 Takes an array of [Executable](JSON-Executable).
@@ -34,7 +35,6 @@ It's treated as a regular [Style](JSON-Style) object, so you can use all its fea
 ```
 
 ### Example
-"base-style" is from [Inheritance](JSON-Inheritance)
 ```json
 {
     "style": {
