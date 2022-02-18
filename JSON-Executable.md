@@ -10,17 +10,23 @@
     "brief": "short one-line description",
     
     // Optional. Is displayed in the executable help message
-    "description": "long description"
+    "description": "single-line description"
 }
 ```
+The description could be multiline:
+```json
+{
+    "description": ["first line of description",
+                    "second line of description"]
+}
+```
+
 Any executable is either a Command or a Namespace.
 
 ### Namespace:
 `commands` property - the same as in the box. Allows nesting.
 ### Command:
 `parameters` or `params` property - an array of [string parameter definitions](Parameters).  
-
----
 
 > **Note**. If _**neither**_ commands _**nor**_ parameters/params property
 > specified, the executable is _**interpreted as a Command**_.
