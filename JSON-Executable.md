@@ -18,8 +18,7 @@ Any executable is either a Command or a Namespace.
 ### Namespace:
 `commands` property - the same as in the box. Allows nesting.
 ### Command:
-[parameters-docs]: <https://github.com/NebelFox/verbox/blob/dev/docs//parameters.md>
-`parameters` or `params` property - an array of [string parameter definitions][parameters-docs].  
+`parameters` or `params` property - an array of [string parameter definitions](Parameters).  
 
 ---
 
@@ -29,9 +28,7 @@ Any executable is either a Command or a Namespace.
 > and parameters property is ignored.
 > _**Both**_ properties _**can't**_ be specified in _**the same**_ executable.
 
-[inheritance-docs]: <https://github.com/NebelFox/verbox/blob/dev/docs/json-deserialization/inheritance.md>
-
 > **Note**. A single _**string**_ may be used _**instead**_ of an _**executable object**_.
 > It is _**interpreted as a Command**_ with _**just a name**_, set to the value
 > of _**this string**_.  
-> Examples of usage in [inheritance.md][inheritance-docs]
+> Examples of usage in [Inheritance](wiki/JsonInheritance)
