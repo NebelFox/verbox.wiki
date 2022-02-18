@@ -29,6 +29,11 @@ _**boxes.json**_
                 {
                     "name": "exit",
                     "brief": "terminates the program"
+                },
+                {
+                    "name": "help",
+                    "brief": "shows help for a specific command/namespace",
+                    "params": "name..."
                 }
             ]
         },
@@ -70,7 +75,7 @@ _**boxes.json**_
             },
             "insert": [
                 {
-                    "before": "exit",
+                    "before": "help",
                     "commands": [
                         "do-nothing",
                         {
@@ -114,6 +119,7 @@ namespace Foo
             {
                 ["change-password"] = context => Console.WriteLine("Failed to change a password"),
                 ["print username"] = _ => Console.WriteLine("User"),
+                ["help"] = context => context.Box.Execute($"{string.Join(' ', (object[])context["name"])} --help"),
                 ["exit"] = context => context.Box.Terminate()
             });
             builder.SetMissingActionsToDummy(); // sets action for "do-nothing"
