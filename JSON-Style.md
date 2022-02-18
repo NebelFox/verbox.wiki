@@ -1,5 +1,5 @@
 ## Style object
-Consists of key-value pairs, each setting a value to a specific style aspect
+Consists of key-value pairs, each setting a value to a specific style aspect. Support [inheritance](JSON-Inheritance)!
 ```json
 {
     "option.prefix": "/",
@@ -50,4 +50,3 @@ style object, so we can reformat the example above as follows:
     "option.prefix": "--"
 }
 ```
-Styles support [inheritance](JSON-Inheritance)!
