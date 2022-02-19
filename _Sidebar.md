@@ -10,3 +10,5 @@
   - [Style](JSON-Style)
   - [Inheritance](JSON-Inheritance)
   - [Examples](JSON-Examples)
+- Templates:
+  - [Help](Template-Help)
