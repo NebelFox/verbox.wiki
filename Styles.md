@@ -16,3 +16,5 @@ new BoxBuilder()
    .Build()
    .StartDialogue();
 ```
+
+List of the all available aspects could be found [here](JSON-Style)!
