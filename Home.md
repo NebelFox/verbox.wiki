@@ -7,6 +7,7 @@ Check out the sidebar sections:
   - [Styles](Styles) - short remark on using styles from C#
   - [Examples](Examples) - few C# code samples
 - JSON - optional ability to define key objects via json:
+  - [Structure](JSON-File) - structure of a file that deserializers accept
   - [Box](JSON-Box) - box object structure and anonymous style
   - [Executable](JSON-Executable) - command/namespace object structure and features
   - [Style](JSON-Style) - all style aspects and subgroups
