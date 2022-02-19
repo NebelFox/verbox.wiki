@@ -45,7 +45,7 @@ private static void Main(string[] args)
                                   "--option parameter=default",
                                   "--option flag:bool=true")
                       .Action(_ => { })))
-       .Style(new Dictionary<string, string> with // so this custom style inherits from the default
+       .Style(new Dictionary<string, string>
         {
             ["dialogue.greeting"] = "Oh, here we go",
             ["help.lobby.title"]  = "Super-duper-exiting program",
