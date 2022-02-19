@@ -33,7 +33,7 @@ private static void Main(string[] args)
                    .Action(context => context.Box.Terminate())) // actually terminates the dialogue
        .Command(new Namespace("namespace", "namespace brief")
                .WithDescription("description")
-               .Member(new Command("variants", "some parameters variants")
+               .Command(new Command("variants", "some parameters variants")
                       .Parameters("positional-string",
                                   "positional-collective...",
                                   "positional-typed:bool",
