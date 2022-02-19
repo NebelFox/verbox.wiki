@@ -1,1 +1,14 @@
 Welcome to the verbox wiki!
+
+Check out the sidebar sections:
+- C# - how to use the Verbox from C#:
+  - [Parameters](Parameters) - parameter variants and the syntax of their definitions
+  - [Types](Types) - key features of typed parameters and how to implement them
+  - [Styles](Styles) - short remark on using styles from C#
+  - [Examples](Examples) - few C# code samples
+- JSON - optional ability to define key objects via json:
+  - [Box](JSON-Box) - box object structure and anonymous style
+  - [Executable](JSON-Executable) - command/namespace object structure and features
+  - [Style](JSON-Style) - all style aspects and subgroups
+  - [Inheritance](JSON-Inheritance) - box/style inheritance features with examples
+  - [Examples](JSON-Examples) - complete example of usage json via C#
