@@ -20,7 +20,7 @@ Serializer and BoxSerializer accept json files of specific structure:
     }
 }
 ```
-`boxes` accepts named [Box objects][JSON-Box], `style` - named [Style objects](JSON-Style)
+`boxes` accepts named [Box objects](JSON-Box), `style` - named [Style objects](JSON-Style)
 > As you may notice, both `styles` and `boxes` properties have similar semantics. 
 
 Names, given to definitions, are used to retrieve them from deserializers and allow [inheritance](JSON-Inheritance).
