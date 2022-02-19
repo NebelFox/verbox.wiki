@@ -50,7 +50,7 @@ _**Alternatively**_ to the `command` property,
 an `insert` or `insert-command-blocks` property
 may be specified. It takes _**an array**_ of `commands insert blocks`.
 Each `commands insert block` contains a `commands` property,
-which is absolutely identical to the same [box](JSON-Box#commands-property) property;
+which is absolutely identical to the [same box property](JSON-Box#commands-property);
 and one of three position specifiers: 
 - `at` - takes either `"begin"` or `"end"` as a value, and inserts the commands at the beginning or at the end respectively.
 - `before` - takes the name of the executable to insert the commands before.
