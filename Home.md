@@ -11,4 +11,4 @@ Check out the sidebar sections:
   - [Executable](JSON-Executable) - command/namespace object structure and features
   - [Style](JSON-Style) - all style aspects and subgroups
   - [Inheritance](JSON-Inheritance) - box/style inheritance features with examples
-  - [Examples](JSON-Examples) - complete example of usage json via C#
+  - [Examples](JSON-Examples) - complete example of using json via C#
