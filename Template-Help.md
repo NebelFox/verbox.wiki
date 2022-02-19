@@ -1,4 +1,5 @@
-### C# & Json
+C# & Json
+---
 ***verbox.json***
 ```json
 {
@@ -35,9 +36,8 @@ builder.Build()
        .StartDialogue();
 ```
 
+Only C#
 ---
-
-### Only C#
 ```c#
 const string description = @"Shows description, parameters, and examples of an executable.
 Parameter full-name means the full 'path' from the box root to it, including its name.
