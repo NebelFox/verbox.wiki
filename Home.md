@@ -13,3 +13,5 @@ Check out the sidebar sections:
   - [Style](JSON-Style) - all style aspects and subgroups
   - [Inheritance](JSON-Inheritance) - box/style inheritance features with examples
   - [Examples](JSON-Examples) - complete example of using json via C#
+- Templates - predefined samples, each in both (json & C#) and (only-C#) variants
+  - [Help](Template-Help) - help command, that is an alternative to the built-in `--help` switch
