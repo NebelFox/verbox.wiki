@@ -17,4 +17,4 @@ new BoxBuilder()
    .StartDialogue();
 ```
 
-List of the all available aspects could be found [here](JSON-Style)!
+List of the all available aspects could be found [here](JSON-Style#all-the-aspects-and-their-default-values)!
