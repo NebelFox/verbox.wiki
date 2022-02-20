@@ -5,7 +5,7 @@
   - [Styles](Styles)
   - [Examples](Examples)
 - JSON:
-  - [Structure](JSON-File)
+  - [File](JSON-File)
   - [Box](JSON-Box)
   - [Executable](JSON-Executable)
   - [Style](JSON-Style)
