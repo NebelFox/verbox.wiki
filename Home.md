@@ -17,3 +17,4 @@ Check out the sidebar sections:
 
 - Templates - predefined samples, each in both (json & C#) and (only-C#) variants
   - [Help](Template-Help) - help command, that is an alternative to the built-in `--help` switch
+  - [Exit](Template-Exit) - exit command, that terminates the box dialogue
