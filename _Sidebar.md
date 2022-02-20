@@ -1,3 +1,4 @@
+[Home](https://github.com/NebelFox/verbox/wiki)
 - C#:
   - [Parameters](Parameters)
   - [Types](Types)
@@ -12,3 +13,4 @@
   - [Examples](JSON-Examples)
 - Templates:
   - [Help](Template-Help)
+  - [Exit](Template-Exit)
