@@ -49,7 +49,7 @@ In this case, the `"derived-style"` is equal to the next one:
 _**Alternatively**_ to the `command` property,
 an `insert-commands`  property
 may be specified. It takes _**an array**_ of `command insert blocks`.
-Each `commands insert block` contains a `commands` property,
+Each `command insert block` contains a `commands` property,
 which is absolutely identical to the [same box property](JSON-Box#commands-property);
 and one of three position specifiers: 
 - `at` - takes either `"top"` or `"bottom"` as a value, and inserts the commands at the beginning or at the end respectively.
