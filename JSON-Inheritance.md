@@ -45,30 +45,30 @@ In this case, the `"derived-style"` is equal to the next one:
 }
 ```
 ---
-### Insert property of Box
+### Insert-commands property of Box
 _**Alternatively**_ to the `command` property,
-an `insert` or `insert-command-blocks` property
-may be specified. It takes _**an array**_ of `commands insert blocks`.
+an `insert-commands`  property
+may be specified. It takes _**an array**_ of `command insert blocks`.
 Each `commands insert block` contains a `commands` property,
 which is absolutely identical to the [same box property](JSON-Box#commands-property);
 and one of three position specifiers: 
-- `at` - takes either `"begin"` or `"end"` as a value, and inserts the commands at the beginning or at the end respectively.
-- `before` - takes the name of the executable to insert the commands before.
-- `after` - takes the name of the executable to insert the commands after.  
+- `at` - takes either `"top"` or `"bottom"` as a value, and inserts the commands at the beginning or at the end respectively.
+- `above` - takes the name of the executable to place the commands above.
+- `below` - takes the name of the executable to place the commands below.  
 Example:
 ```json
 {
     "insert": [
         {
-            "at": "begin",
+            "at": "top",
             "commands": ["foo"]
         },
         {
-            "before": "foo",
+            "above": "foo",
             "commands": ["bar"]
         },
         {
-            "after": "bar",
+            "under": "bar",
             "commands": ["baz"]
         }
     ]
@@ -98,9 +98,9 @@ The order would be:
                 "base": "derived-style",
                 "dialogue.greeting": "Welcome!"
             },
-            "insert": [
+            "insert-commands": [
                 {
-                    "before": "exit",
+                    "above": "exit",
                     "commands": ["help"]
                 }
             ]
