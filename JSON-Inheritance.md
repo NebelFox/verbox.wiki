@@ -58,7 +58,7 @@ and one of three position specifiers:
 Example:
 ```json
 {
-    "insert": [
+    "insert-commands": [
         {
             "at": "top",
             "commands": ["foo"]
@@ -68,7 +68,7 @@ Example:
             "commands": ["bar"]
         },
         {
-            "under": "bar",
+            "below": "bar",
             "commands": ["baz"]
         }
     ]
