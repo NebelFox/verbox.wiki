@@ -14,3 +14,5 @@
 - Templates:
   - [Help](Template-Help)
   - [Exit](Template-Exit)
+- Tips
+  - [Yaml Deserialization](Yaml-Deserialization)
