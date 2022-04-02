@@ -1,4 +1,4 @@
-### Base keyword
+### Base Keyword
 In both Box and Style objects the `base` property
 could be specified, which takes a `string`
 with the name of _**a Box**_ or a _**Style**_ to derive respectively.
@@ -16,7 +16,7 @@ extended with properties, defined in derived object.
 > must use the _**style-serializer**_, 
 > that deserialized the specified style.
 
-### Style inheritance example
+### Style Inheritance Example
 ```json
 {
     "styles": {
@@ -44,8 +44,10 @@ In this case, the `"derived-style"` is equal to the next one:
     }
 }
 ```
+
 ---
-### Insert-commands property of Box
+
+### Insert-commands Property of Box
 _**Alternatively**_ to the `command` property,
 an `insert-commands`  property
 may be specified. It takes _**an array**_ of `command insert blocks`.
@@ -80,8 +82,72 @@ The order would be:
 - foo
 
 > **Note**. Inserts into _**nested**_ namespaces currently are _**not supported**_.
+
 ---
-### Box inheritance example
+
+### Completing Base Box
+
+> **Note.** In this section, **yaml** is used instead of **json** for clarity. 
+> Check out [this page](Yaml-Deserialization) for more info
+
+#### Problem:
+Let's say you have a base box `chatter`, 
+and two derived boxes - `joyful-chatter` and `sad-chatter`:
+```yaml
+chatter:
+  commands:
+    - greet
+joyful-chatter:
+  base: chatter
+  commands:
+    - cheer
+sad-chatter:
+  base: chatter
+  commands:
+    - upset
+```
+Both `joyful-chatter` & `sad-chatter` got `greet` command from `chatter` box.
+Now let's assume you want to have the same action appointed to the `greet` command
+for both derived boxes. But a box is deserialized into an instruction 
+on how to construct the corresponding BoxBuilder, rather than BoxBuilders instance itself.  
+**So changing the deserialized `chatter` won't affect the derived boxes**
+And you would have to duplicate the action appointment 
+for both `joyful-chatter` and `sad-chatter` like so:
+```c#
+// assume that `deserializer` is an Deserializer instance,
+// fed with yaml specification above
+Box joyful = deserializer.Boxes["joyful-chatter"]
+                         .SetAction("greet", 
+                                    context => Console.WriteLine("Hi there!"))
+                         .Build();
+Box sad = deserializer.Boxes["sad-chatter"]
+                      .SetAction("greet", 
+                                 context => Console.WriteLine("Hi there!"))
+                      .Build();
+```
+
+#### Solution
+BoxSerializer allows "extending" an instruction, i.e. append an extra step
+for BoxBuilder constructing process. Moreover, a **derived** box
+is just an instruction on what to add to the **base** box,
+which in turn is constructed with its own instruction.
+So extending the **base** box would affect the **derived** boxes as well.
+It could be done as follows:
+```c#
+deserializer.Boxes.Extend(
+    "chatter",
+    builder => builder.SetAction(
+        "greet",
+        context => Console.WriteLine("Hi there!")
+    )
+);
+```
+So after retrieving `joyful-chatter` or `sad-chatter` they would have
+the action for `greet` command already set!
+
+---
+
+### Box Inheritance Example
 (`"derived-style"` from [Inheritance](JSON-Inheritance#style-inheritance-example))
 ```json
 {
