@@ -4,7 +4,7 @@
   - [Types](Types)
   - [Styles](Styles)
   - [Examples](Examples)
-- JSON:
+- File Specification:
   - [File](JSON-File)
   - [Box](JSON-Box)
   - [Executable](JSON-Executable)
