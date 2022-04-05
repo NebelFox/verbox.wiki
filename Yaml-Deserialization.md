@@ -1,7 +1,7 @@
 ### Overview
 Yaml deserialization is not built-in. However, you can easily implement it! All you need is to convert a **yaml** to **json**. Here is an instruction how to do it.
 
-### Convert:
+### Explained Form:
 ```c#
 // deserializes yaml file to JsonElement
 private static JsonElement YamlToJson(string filepath)
@@ -20,6 +20,23 @@ private static JsonElement YamlToJson(string filepath)
 ```
 
 > `JsonElement` is accepted by verbox Deserializer
+
+### Short Form
+```c#
+private static JsonElement YamlToJson(string filepath)
+{
+    var yamlObject = new DeserializerBuilder().Build().Deserialize(new StreamReader(filepath));
+    return JsonSerializer.Deserialize<JsonElement>(new SerializerBuilder().JsonCompatible().Build().Serialize());
+}
+```
+
+### One-Liner
+```c#
+private static JsonElement YamlToJson(string filepath)
+{
+    return JsonSerializer.Deserialize<JsonElement>(new SerializerBuilder().JsonCompatible().Build().Serialize(new DeserializerBuilder().Build().Deserialize(new StreamReader(filepath))));
+}
+```
 
 ### Usage
 ```c#
