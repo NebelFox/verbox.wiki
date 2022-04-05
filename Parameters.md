@@ -15,7 +15,7 @@ Optional parts:
 > e.g. `name... -> string[]`, `digits:int... -> int[]`.  
 
 ### Switch
-`--switch-name` - as simple as that.
+`--switch-name` - as simple as that, e.g. `--verbose`, `--debug`, `--dry-run`.
 
 ### Option
 Just a **switch**, followed by a **positional**, and optional default value after `=`,  
