@@ -1,25 +1,8 @@
 ### Overview
-Yaml deserialization is not built-in. However, you can easily implement it! All you need is to convert a **yaml** to **json**. Here is an instruction how to do it.
+Yaml deserialization is not built-in. However, you can easily implement it! All you need is to convert a **yaml** to **json**. Here is a method for this!
 
-### Explained Form:
-```c#
-// deserializes yaml file to JsonElement
-private static JsonElement YamlToJson(string filepath)
-{
-    // create a yaml deserializer
-    var yamlDeserializer = new DeserializerBuilder().Build();
-    // use it do read your yaml file into object
-    object yamlObject = yamlDeserializer.Deserialize(new StreamReader(filepath));
-    // create a yaml serializer
-    Serializer yamlSerializer = new SerializerBuilder().JsonCompatible().Build();
-    // serialize obtained object to json string
-    string json = yamlSerializer.Serialize(yamlObject);
-    // deserialize the json string to JsonElement
-    return JsonSerializer.Deserialize<JsonElement>(json);
-}
-```
-
-> `JsonElement` is accepted by verbox Deserializer
+### Requirements
+Make sure you have `YamlDotNet` installed. Here is the [Nuget Package](https://www.nuget.org/packages/YamlDotNet/)
 
 ### Short Form
 ```c#
@@ -53,3 +36,22 @@ BoxBuilder builder = deserializer.Boxes["box-name"];
 > using YamlDeserializer = YamlDotNet.Serialization.Deserializer;
 > using Deserializer = Verbox.Deserialization.Deserializer;
 > ```
+
+### Explained Form
+```c#
+// deserializes yaml file to JsonElement
+private static JsonElement YamlToJson(string filepath)
+{
+    // JsonElement is accepted by Verbox.Deserialization.Deserializer
+    // create a yaml deserializer
+    var yamlDeserializer = new DeserializerBuilder().Build();
+    // use it do read your yaml file into object
+    object yamlObject = yamlDeserializer.Deserialize(new StreamReader(filepath));
+    // create a yaml serializer
+    Serializer yamlSerializer = new SerializerBuilder().JsonCompatible().Build();
+    // serialize obtained object to json string
+    string json = yamlSerializer.Serialize(yamlObject);
+    // deserialize the json string to JsonElement
+    return JsonSerializer.Deserialize<JsonElement>(json);
+}
+```
