@@ -1,5 +1,5 @@
 [Home](https://github.com/NebelFox/verbox/wiki)
-- C#:
+- General:
   - [Parameters](Parameters)
   - [Types](Types)
   - [Styles](Styles)
