@@ -1,13 +1,13 @@
 Welcome to the verbox wiki!
 
 Check out the sidebar sections:
-- C# - how to use the Verbox from C#:
+- General
   - [Parameters](Parameters) - parameter variants and the syntax of their definitions
   - [Types](Types) - key features of typed parameters and how to implement them
   - [Styles](Styles) - short remark on using styles from C#
   - [Examples](Examples) - few C# code samples
 
-- JSON - optional ability to define key objects via json:
+- File Specification
   - [Structure](JSON-File) - structure of a file that deserializers accept
   - [Box](JSON-Box) - box object structure and anonymous style
   - [Executable](JSON-Executable) - command/namespace object structure and features
